@@ -173,3 +173,22 @@ docs/*.gif
 
 # Mac
 .DS_Store
+
+# ---------------------------------------------------------------------------
+# Local / contributor AI tooling — never ship in contribution PRs
+# ---------------------------------------------------------------------------
+.cursor/
+.claude/
+.agents/
+.agent-coordination/
+.codex/
+.continue/
+.aider*
+.windsurf/
+.gemini/
+.github/copilot-instructions.local.md
+docs/agent-workflows/
+AGENTS.local.md
+CLAUDE.local.md
+.mcp.json
+*.mcp.json
